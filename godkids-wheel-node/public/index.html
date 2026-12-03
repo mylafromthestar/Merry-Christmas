@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spin the Wheel!</title>
+  <meta name="description" content="Spin the wheel and win a prize!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="stage">
+    <h1>Spin the Wheel!</h1>
+    <p class="subtitle">Tap the wheel and see what you win.</p>
+
+    <div class="wheel-wrap">
+      <div class="pointer" aria-hidden="true"></div>
+      <canvas id="wheel" width="800" height="800" aria-label="Prize wheel"></canvas>
+      <button id="spin" class="hub" type="button">SPIN</button>
+    </div>
+  </main>
+
+  <dialog id="result" aria-labelledby="result-title">
+    <p class="result-small">You won</p>
+    <h2 id="result-title"><span id="result-amount">₱50</span></h2>
+    <button id="again" type="button">Close</button>
+  </dialog>
+
+  <div id="confetti" aria-hidden="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
